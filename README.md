@@ -10,8 +10,7 @@
 
 
 
-\[阿里云天池金融数据分析赛题](https://tianchi.aliyun.com/competition/entrance/531993/information)，
-基于银行电话营销真实数据（17,500 训练样本、21 维特征、强非均衡），预测客户是否认购定期存款产品。
+\[阿里云天池金融数据分析赛题](https://tianchi.aliyun.com/competition/entrance/531993/information)，基于银行电话营销真实数据（17,500 训练样本、21 维特征、强非均衡），预测客户是否认购定期存款产品。
 
 
 
@@ -78,3 +77,4 @@ pip install -r requirements.txt
 python main.py
 
 # 
+
